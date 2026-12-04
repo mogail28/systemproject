@@ -47,7 +47,7 @@ else:
 
 page = st.sidebar.radio("Navigation", nav_options)
 
-st.title("ECU Faculty Library Management System")
+st.title("ECU Library Management System")
 
 books = db.get_books()
 students = db.get_students()
